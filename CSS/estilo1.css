@@ -1,0 +1,29 @@
+*{
+    padding: 5px;
+    margin: 5px;
+    border: 0px;
+}
+body{
+    background-color: rgba(212, 0, 255, 0.349);
+}
+header{
+    background-color: rgba(255, 166, 0, 0.479);
+    width: auto;
+    height: 50px;
+}
+nav{
+    background-color: rgba(52, 238, 67, 0.5);
+}
+section{
+    background-color: azure;
+    width: auto;
+    height: 200px;
+}
+aside{
+    background-color: rgb(196, 72, 196);
+}
+footer{
+    background-color: rgba(150, 180, 235, 0.925);
+    width: auto;
+    height: 50px;
+}
